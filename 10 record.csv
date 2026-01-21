@@ -1,0 +1,11 @@
+order_id,order_date,customer_name,category,sales,profit,region
+CA-2013-152156,2013-11-09,"Claire Gute",Furniture,261.96,41.91,South
+CA-2013-152156,2013-11-09,"Claire Gute",Furniture,731.94,219.58,South
+CA-2013-138688,2013-06-13,"Darrin Van Huff","Office Supplies",14.62,6.87,West
+US-2012-108966,2012-10-11,"Sean O'Donnell",Furniture,957.58,-383.03,South
+US-2012-108966,2012-10-11,"Sean O'Donnell","Office Supplies",22.37,2.52,South
+CA-2011-115812,2011-06-09,"Brosina Hoffman",Furniture,48.86,14.17,West
+CA-2011-115812,2011-06-09,"Brosina Hoffman","Office Supplies",7.28,1.97,West
+CA-2011-115812,2011-06-09,"Brosina Hoffman",Technology,907.15,90.72,West
+CA-2011-115812,2011-06-09,"Brosina Hoffman","Office Supplies",18.50,5.78,West
+CA-2011-115812,2011-06-09,"Brosina Hoffman","Office Supplies",114.90,34.47,West
